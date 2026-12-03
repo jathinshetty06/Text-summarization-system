@@ -2,5 +2,6 @@ scikit-learn
 networkx
 streamlit
 transformers
-torch
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1+cpu
 rouge-score
