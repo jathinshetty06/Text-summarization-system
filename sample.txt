@@ -1,0 +1,10 @@
+Artificial Intelligence is transforming the modern world.
+It enables computers to perform tasks that typically require
+human intelligence. Machine learning is an important branch
+of artificial intelligence. It allows systems to learn from
+data and improve their performance over time.
+
+Natural Language Processing is another important field of AI.
+It helps computers understand, interpret, and generate human
+language. NLP is widely used in chatbots, translation systems,
+and text summarization applications.

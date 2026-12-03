@@ -1,0 +1,6 @@
+scikit-learn
+networkx
+streamlit
+transformers
+torch
+rouge-score
