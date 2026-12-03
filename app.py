@@ -8,7 +8,16 @@ st.caption("Extractive (TextRank) vs Abstractive (DistilBART)")
 text = st.text_area("Paste your article", height=250)
 ref = st.text_area("Reference summary (optional, for ROUGE scores)", height=80)
 method = st.radio("Method", ["Extractive", "Abstractive", "Compare both"], horizontal=True)
-n = st.slider("Sentences (extractive)", 1, 8, 3)
+total_sentences = len(split_sentences(text))
+
+max_sentences = max(1, total_sentences)
+
+n = st.slider(
+    "Sentences (extractive)",
+    min_value=1,
+    max_value=max_sentences,
+    value=min(3, max_sentences)
+)
 
 if st.button("Summarize", type="primary") and text.strip():
     st.write(f"Input: {len(text.split())} words, {len(split_sentences(text))} sentences")
